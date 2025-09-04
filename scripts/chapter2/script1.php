@@ -7,7 +7,6 @@
 * bool
 * null
 * array
-
 * resource
 * object
 * callable
